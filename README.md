@@ -1,6 +1,8 @@
-# School Data Consolidator
+# Grade-Data-Analyzer
 
-A standalone desktop application for teachers to consolidate and analyze school assessment data.
+A standalone desktop application for teachers (especially NYC DOE) to consolidate and analyze school assessment data.
+
+**Grade-Data-Analyzer** - Robust data normalization and analytics for grades and assessments.
 
 Built with a strong focus on the **data layer** — it normalizes exports from common sources (STARS/ATS, Google Classroom, Schoology, teacher Excel gradebooks) into a clean, consistent schema.
 
